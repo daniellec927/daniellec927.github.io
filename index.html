@@ -9,6 +9,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,600&family=Source+Sans+3:wght@400;600&family=IBM+Plex+Mono:wght@400&display=swap">
 <link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%231F5FA8%22/%3E%3Ctext x=%2232%22 y=%2242%22 font-family=%22Georgia,serif%22 font-size=%2228%22 fill=%22white%22 text-anchor=%22middle%22%3EDC%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="Danielle Choi · Data Analyst">
+<meta property="og:description" content="Data analyst with a cognitive science background: SQL, Python, and Tableau for healthcare and product analytics.">
+<meta property="og:url" content="https://daniellec927.github.io/">
+<meta property="og:type" content="website">
 </head>
 <body>
 
@@ -39,6 +44,7 @@
       <a href="mailto:daniellec927@gmail.com">daniellec927@gmail.com</a>
       <a href="https://www.linkedin.com/in/daniellec927">LinkedIn</a>
       <a href="https://github.com/daniellec927">GitHub</a>
+      <a href="assets/files/Danielle_Choi_CV.pdf">Resume (PDF)</a>
     </div>
   </div>
 </section>
@@ -55,20 +61,40 @@
 
       <article class="card">
         <div class="meta"><span class="status done">Complete</span><span class="tag">SQL · Snowflake</span><span class="tag">Python</span><span class="tag">Tableau</span></div>
-        <h3>EV charging gap analysis</h3>
+        <h3><a href="projects/ev-charging-gap.html">EV charging gap analysis</a></h3>
         <p><strong>A 22-mile charging disadvantage turned out to be one stale record.</strong> I joined federal charging-station data with Hyundai port specs in Snowflake SQL to find the longest charging gap on the Los Angeles to Las Vegas route for each Ioniq 5 cohort. At first, 2025 NACS cars looked 22 miles worse off (92.5 vs. 70.2 driving miles). The difference came from one station listed as operational but actually unavailable; once removed, every cohort faced about 92 miles.</p>
         <div class="actions">
-          <a href="https://github.com/daniellec927/ncas-hyundai-project">Code and write-up<span class="sr-only"> for the EV charging gap analysis</span></a>
+          <a href="projects/ev-charging-gap.html">Read the case study<span class="sr-only"> on the EV charging gap analysis</span></a>
           <a href="https://public.tableau.com/views/nacs-project/dashboard">Interactive dashboard<span class="sr-only"> for the EV charging gap analysis</span></a>
+          <a href="https://github.com/daniellec927/nacs-charging-gap">Code<span class="sr-only"> for the EV charging gap analysis</span></a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="meta"><span class="status done">Live</span><span class="tag">Data cleaning</span><span class="tag">HTML · JavaScript</span><span class="tag">Built at the VA</span></div>
+        <h3><a href="https://daniellec927.github.io/veterans-day-discount-deal/">Veterans Day Deals 2024</a></h3>
+        <p><strong>A spreadsheet veterans couldn't browse became a searchable website, and it led to my promotion.</strong> At the U.S. Department of Veterans Affairs, I turned a list of 100+ Veterans Day discounts into a site you can filter by category and state, with a list view and a map view. I built it on my own initiative.</p>
+        <div class="actions">
+          <a href="https://daniellec927.github.io/veterans-day-discount-deal/">Visit the site<span class="sr-only">: Veterans Day Deals 2024</span></a>
+          <a href="https://github.com/daniellec927/veterans-day-discount-deal">Code<span class="sr-only"> for Veterans Day Deals 2024</span></a>
         </div>
       </article>
 
       <article class="card">
         <div class="meta"><span class="status done">Complete</span><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">Course case study</span></div>
         <h3>Which sales leads will convert?</h3>
-        <p><strong>A tuned random forest found 85% of converting leads on held-out data.</strong> Using 4,612 leads from an EdTech company (an MIT IDSS program case), I compared decision-tree and random-forest models and turned the most important features into recommendations for the sales team.</p>
+        <p><strong>A tuned random forest found 85% of converting leads on held-out data.</strong> Using 4,612 leads from an EdTech company (an MIT IDSS program case), I compared decision-tree and random-forest models and turned the most important features, led by time spent on the website, into recommendations for the sales team.</p>
         <div class="actions">
           <a href="https://github.com/daniellec927/customer-conversion-prediction">Code<span class="sr-only"> for the lead conversion project</span></a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="meta"><span class="status done">Complete</span><span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">Regression</span></div>
+        <h3>Will a fuel-economy model hold up on next year's cars?</h3>
+        <p><strong>R² 0.98 on a random split, but error rose about 60% on future model years.</strong> I predicted combined MPG for ~19,000 EPA vehicles, then retrained on 2010–2023 and tested on 2024–2026 to see how the model would really perform. R² held at 0.95, and 15 of the 20 largest errors were front-wheel-drive vehicles. UCLA capstone.</p>
+        <div class="actions">
+          <a href="https://github.com/daniellec927/vehicle-fuel-economy-prediction">Code<span class="sr-only"> for the fuel-economy project</span></a>
         </div>
       </article>
 
@@ -86,6 +112,7 @@
     <div class="building">
       <h3>Currently building</h3>
       <ul>
+        <li>Healthcare data analytics externship with TruBridge (via Extern)</li>
         <li>Did Medicaid expansion increase preventive care? A difference-in-differences evaluation with CDC survey data</li>
         <li>Finding and testing a fix for checkout drop-off: funnel analysis and A/B test design in SQL</li>
       </ul>
@@ -100,28 +127,27 @@
     <h2 class="section-title">Where I've worked</h2>
 
     <div class="job">
-      <div class="when">Sep 2024 – Jun 2025</div>
+      <div class="when">Jun 2025 – Aug 2025</div>
       <div>
-        <h3>Prompt Engineering Intern → Team Coordinator</h3>
-        <p class="org">U.S. Department of Veterans Affairs · Digital Media Engagement</p>
+        <h3>AI Perception &amp; Robotics Intern</h3>
+        <p class="org">ZE-KI (Center for Experiential AI) · Berlin, Germany</p>
         <ul>
-          <li>Built multi-step LLM pipelines to draft articles about veterans for national publications, using few-shot and chain-of-thought prompting to keep style consistent.</li>
-          <li>Designed a claim-level fact-checking system that checks each statement against source documents; adopted by the 11-person prompt engineering team.</li>
-          <li>On my own initiative, turned spreadsheet data into a veterans' benefits website searchable by region and category; promoted to team coordinator.</li>
-          <li>Helped non-technical teammates adopt AI workflows and tracked content performance with Hootsuite analytics.</li>
+          <li>Added person-tracking logic to an elder-care companion robot: it follows the active speaker, or the nearest person when no one is speaking.</li>
+          <li>Used DeepFace facial-expression recognition so the robot responds to a user's expression in a fitting way, instead of only mirroring it.</li>
+          <li>Built external image capture with exposure correction for backlit faces, working around the robot's closed core system.</li>
         </ul>
       </div>
     </div>
 
     <div class="job">
-      <div class="when">Jun 2025 – Aug 2025</div>
+      <div class="when">Sep 2024 – Jun 2025</div>
       <div>
-        <h3>AI Perception &amp; Robotics Intern</h3>
-        <p class="org">ZE-KI · Berlin, Germany</p>
+        <h3>Prompt Engineering Intern → Team Coordinator</h3>
+        <p class="org">U.S. Department of Veterans Affairs · Digital Media Engagement · Remote</p>
         <ul>
-          <li>Added perception features to an elder-care companion robot: following the active speaker, or the nearest person when no one is speaking.</li>
-          <li>Changed the robot's facial expressions from mimicking the speaker to responding appropriately, so interactions felt natural.</li>
-          <li>Without access to the robot's core system, built external image capture with exposure correction for backlit faces, feeding the robot's existing recognition data.</li>
+          <li>On my own initiative, turned a spreadsheet of veterans' benefits into a website searchable by region and category (<a href="https://daniellec927.github.io/veterans-day-discount-deal/">see it live</a>); this led to my promotion to Team Coordinator.</li>
+          <li>Designed a claim-level fact-checking workflow that checks each statement in an AI-drafted article against its source documents; the 11-person prompt-engineering team adopted it.</li>
+          <li>Built multi-step ChatGPT and Claude prompt pipelines to draft articles about veterans for national publications in a consistent house style.</li>
         </ul>
       </div>
     </div>
@@ -133,12 +159,13 @@
         <p class="org">UCLA Psi Chi (Psychology Honor Society)</p>
         <ul>
           <li>Co-wrote IRB protocols for a survey study of help-seeking intentions among ~575 undergraduate students of color.</li>
-          <li>Contributed to the ANOVA analysis and presented the poster at the UCLA Psychology Undergraduate Research Conference.</li>
+          <li>Contributed to the ANOVA analysis and presented the poster to 100+ faculty and students at the UCLA Psychology Undergraduate Research Conference.</li>
           <li>The study received the 2024 Psi Chi Award of Achievement for Diversity and Equality in Research.</li>
         </ul>
       </div>
     </div>
 
+    <p class="skills"><strong>Education:</strong> B.S. Cognitive Science, UCLA (2026), minors in Data Science Engineering and Philosophy · GPA 3.90</p>
     <p class="skills"><strong>Tools:</strong> SQL (Snowflake) · Python (pandas, scikit-learn, PyTorch) · Tableau · Excel · LLM APIs · English and Korean</p>
   </div>
 </section>
@@ -155,7 +182,7 @@
 </main>
 
 <footer>
-  <div class="container">© 2026 Danielle Choi</div>
+  <div class="container">© 2026 Danielle Choi · <a href="mailto:daniellec927@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/daniellec927">LinkedIn</a> · <a href="https://github.com/daniellec927">GitHub</a></div>
 </footer>
 
 </body>

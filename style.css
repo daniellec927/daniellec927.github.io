@@ -76,7 +76,8 @@ section:last-of-type{border-bottom:0}
 .job li{margin-bottom:4px}
 @media (max-width:620px){.job{grid-template-columns:1fr}}
 
-.skills{color:var(--muted);margin-top:20px}
+.skills{color:var(--muted);margin-top:12px}
+.skills:first-of-type{margin-top:24px}
 .contact-text{max-width:60ch}
 
 /* Accessibility helpers */
@@ -109,3 +110,24 @@ figcaption{font-size:.9rem;color:var(--muted);margin-top:8px}
 .big-number b{display:block;font-family:var(--f-head);font-size:1.9rem;font-variant-numeric:tabular-nums}
 .big-number span{font-size:.9rem;color:var(--muted)}
 .back{display:inline-block;margin-top:32px;font-weight:600}
+
+/* Chart on case-study pages */
+.chart{width:100%;height:auto;font-family:var(--f-body)}
+.chart .axis{stroke:var(--line)}
+.chart .grid{stroke:var(--line);stroke-dasharray:2 4}
+.chart text{fill:var(--muted);font-size:15px}
+.chart .row-label{fill:var(--ink);font-size:16px}
+.chart .before{fill:var(--surface);stroke:var(--muted);stroke-width:2}
+.chart .after{fill:var(--accent)}
+.chart .link{stroke:var(--muted);stroke-width:2}
+.chart .val{font-size:15px;font-variant-numeric:tabular-nums}
+.chart .val-after{fill:var(--accent);font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.9rem;color:var(--muted);margin-top:6px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.legend .k-before{border:2px solid var(--muted);background:var(--surface)}
+.legend .k-after{background:var(--accent)}
+table.data{border-collapse:collapse;width:100%;font-size:.95rem;font-variant-numeric:tabular-nums}
+table.data th,table.data td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+table.data th{font-weight:600;color:var(--muted);font-size:.85rem}
+table.data td.num,table.data th.num{text-align:right}
+.table-wrap{overflow-x:auto}
